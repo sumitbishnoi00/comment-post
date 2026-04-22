@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment Post</title>
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="icon" type="image/x-icon" href="./assets/images/girl-img.webp">
+    <!-- Primary Meta Tags -->
+    <title>Comment Post</title>
+    <meta name="title" content="Comment Post" />
+    <meta name="description"
+        content="Dictumst vulputate eget quisque iaculis hendrerit quis ut fringilla. Senectus gravida sed interdum pretium at quam morbi. Nunc, libero nam cursus sem faucibus urna. Hendrerit vulputate in duis donec sit. Ut vitae dolor fringilla urna eget aliquet." />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://comment-plum.vercel.app/" />
+    <meta property="og:title" content="Comment Post" />
+    <meta property="og:description"
+        content="Dictumst vulputate eget quisque iaculis hendrerit quis ut fringilla. Senectus gravida sed interdum pretium at quam morbi. Nunc, libero nam cursus sem faucibus urna. Hendrerit vulputate in duis donec sit. Ut vitae dolor fringilla urna eget aliquet." />
+    <meta property="og:image" content="/meta-img.png" />
+
+    <!-- X (Twitter) -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://comment-plum.vercel.app/" />
+    <meta property="twitter:title" content="Comment Post" />
+    <meta property="twitter:description"
+        content="Dictumst vulputate eget quisque iaculis hendrerit quis ut fringilla. Senectus gravida sed interdum pretium at quam morbi. Nunc, libero nam cursus sem faucibus urna. Hendrerit vulputate in duis donec sit. Ut vitae dolor fringilla urna eget aliquet." />
+    <meta property="twitter:image" content="/meta-img.png" />
+
+    <!-- Meta Tags Generated with https://metatags.io -->
+</head>
+
+<body>
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="input-box">
+                    <img src="./assets/images/girl-img.webp" alt="girl-img">
+
+                    <input class="comment" type="text" placeholder="Write your comment here..." required>
+
+                    <button class="post-comment" onclick="openModal()">Post Comment</button>
+                </div>
+                <div class="modal" id="postModal">
+                    <div class="modal-box">
+                        <h2 class="heading">Create Post</h2>
+                        <div class="cut" onclick="closeModal()">
+                            <svg class="svg-cut" width="45" height="45" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M17.6569 16.2427L13.4142 12L17.6569 7.75738L16.2426 6.34317L12 10.5858L7.75736 6.34317L6.34315 7.75738L10.5858 12L6.34315 16.2427L7.75736 17.6569L12 13.4142L16.2426 17.6569L17.6569 16.2427Z"
+                                    fill="#808080" />
+                            </svg>
+                        </div>
+
+                        <div class="top-box">
+                            <input class="top-left-input" type="text" placeholder="Post title will be here..." required>
+                            <input class="top-right-input" type="text" placeholder="Select Event" required>
+                            <svg class="svg-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <g opacity="0.6">
+                                    <path
+                                        d="M16.293 9.29297L12 13.586L7.70697 9.29297L6.29297 10.707L12 16.414L17.707 10.707L16.293 9.29297Z"
+                                        fill="black" />
+                                </g>
+                            </svg>
+
+                        </div>
+
+                        <textarea placeholder="Post description will be here..." required></textarea>
+
+                        <div class="bottom-area">
+                            <button class="photo-btn">Select Photos</button>
+                            <button class="create-btn">Create Post</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
